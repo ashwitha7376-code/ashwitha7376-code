@@ -47,7 +47,7 @@ I am a BCA graduate with completed Data Science training and practical project e
 
 ## 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: www.linkedin.com/in/ashwitha-062b903b1
 - GitHub: https://github.com/ashwitha7376-code
 - Email:ashwitha7376@gmail.com
 
