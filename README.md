@@ -2,50 +2,53 @@
 
 ### Aspiring Data Analyst | BCA Graduate (2026)
 
-I am a BCA graduate with completed Data Science training and a strong interest in Data Analytics. I enjoy working with data, cleaning datasets, exploring patterns and creating meaningful visualizations.
+I am a BCA graduate with completed Data Science training and practical project experience. I enjoy transforming raw data into meaningful insights through data cleaning, exploratory data analysis and visualization.
 
-### 🎯 About Me
-- 🎓 BCA Graduate (2026)
-- 📊 Completed 3-month Data Science training at Zephyr Technologies, Mangalore
-- 🐍 Learning and practising Python for Data Analysis
+## 👩‍💻 About Me
+
+- 🎓 BCA Graduate – 2026
+- 📊 Completed Data Science Training at Zephyr Technologies, Mangalore
+- 🐍 Practising Python for Data Analysis
 - 📈 Interested in SQL, Excel and Power BI
-- 🔍 Interested in data cleaning, EDA and data visualization
-- 💼 Seeking entry-level Data Analyst opportunities
+- 🔍 Interested in Data Cleaning, EDA and Business Intelligence
+- 🎯 Seeking Entry-Level Data Analyst Opportunities
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-- **Programming:** Python
-- **Python Libraries:** Pandas, NumPy, Matplotlib
-- **Database:** SQL Fundamentals, MySQL, PostgreSQL
-- **Data Analysis:** Data Cleaning, Data Preprocessing, EDA
-- **Visualization:** Power BI, Excel
-- **Tools:** Jupyter Notebook, VS Code, MySQL Workbench
+| Category | Skills |
+|---|---|
+| Programming | Python |
+| Libraries | Pandas, NumPy, Matplotlib |
+| Database | SQL Fundamentals, MySQL, PostgreSQL |
+| Spreadsheet | Microsoft Excel |
+| Visualization | Power BI |
+| Analysis | Data Cleaning, EDA, Data Preprocessing |
+| Tools | Jupyter Notebook, VS Code, MySQL Workbench |
 
-### 📂 My Projects
+## 📂 Featured Projects
 
-**1. Retail Sales Data Analysis**
+### 1. Retail Sales Data Analysis
 - Data cleaning and preprocessing
 - Exploratory data analysis
-- SQL queries and business insights
+- SQL queries
+- Sales performance analysis
 - Power BI dashboard
 
-**2. Excel Data Analytics**
-- Excel formulas
+### 2. Excel Data Analytics
+- Excel formulas and functions
 - Data cleaning
 - Pivot Tables
 - Charts and dashboards
 
-**3. Python Data Analysis**
-- Python and Pandas
-- NumPy operations
+### 3. Python Data Analysis
+- Pandas and NumPy
+- Data exploration
 - Data visualization using Matplotlib
 
-*Add each project link here after uploading the project.*
+## 📫 Connect With Me
 
-### 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/ashwitha-pv
-- GitHub: https://github.com/ashwithapallathadka370-ux
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: https://github.com/ashwitha7376-code
 - Email:ashwitha7376@gmail.com
 
-I am continuously learning and building practical projects to improve my analytical and technical skills.
+I am continuously learning and building practical projects to strengthen my analytical and technical skills.
