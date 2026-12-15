@@ -45,6 +45,7 @@ I am a BCA graduate with completed Data Science training and a strong interest i
 ### 📫 Connect With Me
 
 - LinkedIn: https://linkedin.com/in/ashwitha-pv
-- GitHub: https://github.com/YOUR-USERNAME
+- GitHub: https://github.com/ashwithapallathadka370-ux
+- Email:ashwitha7376@gmail.com
 
 I am continuously learning and building practical projects to improve my analytical and technical skills.
